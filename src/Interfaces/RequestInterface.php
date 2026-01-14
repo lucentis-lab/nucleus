@@ -1,6 +1,6 @@
 <?php
 
-namespace Nucleus\Contracts\Http;
+namespace Nucleus\Interfaces\Http;
 
 use Psr\Http\Message\ServerRequestInterface;
 
@@ -10,7 +10,7 @@ use Psr\Http\Message\ServerRequestInterface;
  * Extends PSR‑7 ServerRequestInterface with convenient helpers
  * for query and body input access.
  */
-interface NucleusRequestInterface extends ServerRequestInterface
+interface RequestInterface extends ServerRequestInterface
 {
     /**
      * Retrieve a query (GET) parameter by key.
